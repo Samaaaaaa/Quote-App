@@ -5,7 +5,8 @@
 
 .container{
     width: 80%;
-    padding-left: 155px;
+    max-width: 720px;
+    margin: 0 auto;
     text-align: center;
     padding-top: 30px;
 }
@@ -19,14 +20,14 @@ section{
 }
 
 h1{
-    padding: 50px;
-    font-size: 80px;
+    padding: 50px 0;
+    font-size: clamp(34px, 9vw, 80px);
     font-weight: 700;
 }
 
 h4{
-    margin: 20px;
-    font-size: 35px;
+    margin: 20px 0;
+    font-size: clamp(18px, 4.5vw, 35px);
 }
 
 button{
@@ -41,4 +42,10 @@ button{
 
 button:hover{
     background-color: #FBEEAC;
+}
+
+/* ---------- phone fixes ---------- */
+@media (max-width: 768px) {
+  .container { width: 90%; }
+  section { height: auto; min-height: 100vh; padding-bottom: 3rem; }
 }
